@@ -66,7 +66,7 @@ The data are stored under the `data/` directory, with raw inputs in `data/raw/` 
 
 The notebooks expect the raw data to be available under `data/raw/`.
 
-- Châteaubourg data: download the required files from the corresponding Zenodo repository (link to be added).
+- Châteaubourg data: download the required files from the corresponding Zenodo repository : https://zenodo.org/records/21602918.
 - London bike-sharing data: the raw files under `data/raw/tfl-bike-details/` should be downloaded from the Transport for London cycling data portal for the year 2024, under the stated license: https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service.
   You can access the data portal here: https://cycling.data.tfl.gov.uk/#!usage-stats%2F
 - The file `livecyclehireupdates.xml` can be downloaded directly from: https://tfl.gov.uk/tfl/syndication/feeds/cycle-hire/livecyclehireupdates.xml
