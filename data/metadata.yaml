@@ -1,0 +1,46 @@
+datasets:
+  - name: chateaubourg
+    description: Road network of Châteaubourg with traffic and speed attributes used for clustering experiments.
+    source: Châteaubourg transport dataset
+    source_url: confidential partner, OSM
+    version: 2022-01
+    raw_available: true
+    raw_files:
+      - data/raw/chateaubourg.geojson
+      - data/raw/chateaubourg_citycenter.geojson
+      - data/raw/chateaubourg_speed.csv
+      - data/raw/chateaubourg_speed_details.csv
+      - data/raw/chateaubourg_traffic_details.csv
+      - data/raw/chateaubourg_trafic_light.csv
+    processed_files:
+      - data/processed/chateaubourg_geographical_distances.csv
+      - data/processed/chateaubourg_sorted_ids.csv
+      - data/processed/chateaubourg_speed_distances.csv
+      - data/processed/chateaubourg_traffic_distances.csv
+      - data/processed/chateaubourg_traffic_details.csv
+      - data/processed/chateaubourg_traffic_details_median.csv
+
+  - name: london_bike_sharing
+    description: London bike-sharing station network with flow, duration, and self-loop attributes.
+    source: Transport for London (TfL)
+    source_url: "https://cycling.data.tfl.gov.uk/#!usage-stats%2F"
+    license: "https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service"
+    version: 2024
+    raw_available: true
+    raw_files:
+      - data/raw/stations.csv
+      - data/raw/london_self_trips.csv
+      - data/raw/livecyclehireupdates.xml
+      - data/raw/tfl-bike-details/
+    processed_files:
+      - data/processed/london_od.csv
+      - data/processed/london_sorted_stations.csv
+      - data/processed/london_self_loops.csv
+      - data/processed/london_speed.csv
+      - data/processed/london_speed_arrivals.csv
+      - data/processed/london_speed_departures.csv
+      - data/processed/london_traffic.csv
+      - data/processed/london_traffic_arrivals.csv
+      - data/processed/london_traffic_departures.csv
+      - data/processed/london_median_duration_mn.csv
+    notes: "Raw TfL data must be downloaded separately for the year 2024; the livecyclehireupdates.xml file is also required."
